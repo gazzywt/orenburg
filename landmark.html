@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стела "Европа-Азия"</title>
+    <link rel="stylesheet" href="css/sttyle.css">
+</head>
+
+<body>
+
+    <body>
+        <header class="header">
+            <div class="container">
+                <a href="index.html" class="logo"><img src="img/favicon.png" alt="Логотип">Оренбуржье</a>
+                <button class="burger" onclick="document.querySelector('.nav').classList.toggle('open')">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Поиск</a></li>
+                        <li><a href="index.html">Популярное</a></li>
+                        <li><a href="index-dark.html">Тёмная тема</a></li>
+                        <li><a href="login.html">Вход</a></li>
+                        <li><a href="register.html">Регистрация</a></li>
+                        <li><a href="index.html">Профиль</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <section class="section">
+            <div class="container">
+                <div class="landmarkers">
+                    <article class="landmark-img">
+                        <img src="img/favicon.png" alt="Стела Европа-Азия">
+                    </article>
+                    <article class="landmark-descriprion">
+
+                        <h1>Стела "Европа-Азия"</h1>
+                        <div class="bold">
+                            <p>категория</p>
+                            <h4 class="bold">Памятник архитектуры</h4>
+                        </div>
+                        <div>
+                            <p>Автор</p>
+                            <h4 class="bold">Анна Смирнова</h4>
+                        </div>
+                        <div>
+                            <p>рейтинг</p>
+                            <h4 class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605<small class="small">(128)</small>
+                            </h4>
+                        </div>
+                        <div>
+                            <p>Описание</p>
+                            <span class="description bold">Стела "Европа-Азия" - один из самых узнаваемых символов
+                                оренбуржья,
+                                Установленный на границе частей света. Монумент привлекает туристов со всей России и
+                                служит
+                                популярной точкой для фотографий</p>
+                            </span>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="comments">
+                    <div class="comment">
+                        <div class="comment-between">
+                            <h4 class="name">Мария Ивановна</h4>
+                            <p class="date">24 марта 2026</p>
+                        </div>
+                        <span class="opisanie">Очень впечатляющее место! Стоит увидеть своими глазами — особенно на
+                            закате.</span>
+                    </div>
+                    <div class="comment">
+                        <div class="comment-between">
+                            <h4 class="name">Иария Мавановна</h4>
+                            <p class="date">2-0 марта 2026</p>
+                        </div>
+                        <span class="opisanie">Очень впечатляющее место! Стоит увидеть своими глазами — особенно на
+                            закате.</span>
+                    </div>
+                    <div class="comment">
+                        <div class="comment-between">
+                            <h4 class="name">Ивановна Мария </h4>
+                            <p class="date">200 марта 2026</p>
+                        </div>
+                        <span class="opisanie">Очень впечатляющее место! Стоит увидеть своими глазами — особенно на
+                            закате.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <h2>Предложить исправление</h2>
+                <form class="feedback-form" action="#" method="post" enctype="multipart/form-data">
+                    <div class="row row--2">
+                        <label>
+                            Имя пользователя
+                            <input type="text" name="name" required="">
+                        </label>
+                        <label>
+                            E-mail для обратной связи
+                            <input type="email" name="email" required="">
+                        </label>
+                    </div>
+                    <label>
+                        Тип исправления
+                        <select name="type" required="">
+                            <option value="">— Выберите —</option>
+                            <option>Неточность в описании</option>
+                            <option>Устаревшие данные</option>
+                            <option>Некорректные координаты</option>
+                            <option>Некачественное фото</option>
+                            <option>Другое</option>
+                        </select>
+                    </label>
+                    <label>
+                        Описание предлагаемого исправления
+                        <textarea name="description" rows="5" required=""></textarea>
+                    </label>
+                    <label>
+                        Подтверждающее фото
+                        <input type="file" name="photo" accept="image/*">
+                    </label>
+                    <label class="check">
+                        Согласен на обработку персональных данных <input type="checkbox" required>
+                        
+                    </label>
+                    <div class="actions">
+                        <button class="btn btn-send" type="submit">Отправить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </body>
+
+</html>

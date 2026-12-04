@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/sttyle.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"><img src="img/favicon.png" alt="Логотип">Оренбуржье</a>
+            <button class="burger" onclick="document.querySelector('.nav').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Поиск</a></li>
+                    <li><a href="index.html">Популярное</a></li>
+                    <li><a href="index-dark.html">Тёмная тема</a></li>
+                    <li><a href="login.html">Вход</a></li>
+                    <li><a href="register.html">Регистрация</a></li>
+                    <li><a href="index.html">Профиль</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- поиск -->
+    <section class="search-section">
+        <div class="container">
+            <h1>Поиск по категориям:</h1>
+            <div class="search-test">
+                <form class="search-form" method="get">
+
+                    <input type="search" id="search-input" class="search-input" name="q" list="categories"
+                        placeholder="Например: Памятник архитектуры">
+                    <button class="btn btn-search" type="submit">Найти</button>
+                </form>
+
+                <datalist id="categories" class="categories">
+                    <option value="меню"></option>
+                    <option value="Природные объекты"></option>
+                    <option value="памятники архитектуры"></option>
+                    <option value="Исторические места"></option>
+                </datalist>
+                <div class="search-hints">
+                    <span>Природные объекты</span>
+                    <span>памятники архитектуры</span>
+                    <span>Меню</span>
+                    <span>Исторические места</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Преимущества -->
+    <section class="section">
+        <div class="container">
+            <h1>Преимущества платформы</h1>
+            <div class="cards">
+                <a href="landmark.html">
+                    <article class="card">
+                        <img src="img/favicon.png" alt="Доступная информация">
+                        <div class="body">
+                            <h3>Удобная загрузка</h3>
+                        </div>
+                    </article>
+                </a>
+                <a href="landmark.html">
+                    <article class="card">
+                        <img src="img/kot.png" alt="Доступная информация">
+                        <div class="body">
+                            <h3>Быстрая публикация</h3>
+                        </div>
+                    </article>
+                </a>
+                <a href="landmark.html">
+                    <article class="card">
+                        <img src="img/favicon.png" alt="Доступная информация">
+                        <div class="body">
+                            <h3>Полезная информация</h3>
+                        </div>
+                    </article>
+                </a>
+                <a href="landmark.html">
+                    <article class="card">
+                        <img src="img/kot.png" alt="Доступная информация">
+                        <div class="body">
+                            <h3>Отзывы о досторпремечательности</h3>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h1>Популярные достопремечательности</h1>
+            <div class="landmark-cards">
+                <article class="card-2">
+                    <img src="img/kot.png" alt="Стела Европа-Азия">
+                    <div class="body">
+                        <h3 class="name">Стела Европа-Азия</h3>
+                        <span class="description">Памятник архитектуры</span>
+                        <span class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605</span>
+                        <div><a class="btn landmark-btn" href="landmark.html">Подробнее</a></div>
+                    </div>
+                </article>
+                <article class="card-2">
+                    <img src="img/kot.png" alt="Стела Европа-Азия">
+                    <div class="body">
+                        <h3 class="name">Стела Европа-Азия</h3>
+                        <span class="description">Памятник архитектуры</span>
+                        <span class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605</span>
+                        <div><a class="btn landmark-btn" href="landmark.html">Подробнее</a></div>
+                    </div>
+
+                </article>
+                <article class="card-2">
+                    <img src="img/kot.png" alt="Стела Европа-Азия">
+                    <div class="body">
+                        <h3 class="name">Стела Европа-Азия</h3>
+                        <span class="description">Памятник архитектуры</span>
+                        <span class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605</span>
+                        <div><a class="btn landmark-btn" href="landmark.html">Подробнее</a></div>
+                    </div>
+                </article>
+                <article class="card-2">
+                    <img src="img/kot.png" alt="Стела Европа-Азия">
+                    <div class="body">
+                        <h3 class="name">Стела Европа-Азия</h3>
+                        <span class="description">Памятник архитектуры</span>
+                        <span class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605</span>
+                        <div><a class="btn landmark-btn" href="landmark.html">Подробнее</a></div>
+                    </div>
+                </article>
+                <article class="card-2">
+                    <img src="img/kot.png" alt="Стела Европа-Азия">
+                    <div class="body">
+                        <h3 class="name">Стела Европа-Азия</h3>
+                        <span class="description">Памятник архитектуры</span>
+                        <span class="rating">&#x2605&#x2605&#x2605&#x2605&#x2605</span>
+                        <div><a class="btn landmark-btn" href="landmark.html">Подробнее</a></div>
+                    </div>
+
+
+                </article>
+            </div>
+
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <h1>Наши партнёры</h1>
+            <div class="partners">
+                <article class="partner">
+                    <a href="index.html"><img src="img/favicon.png" alt="Пекарня"></a>
+                </article>
+                <article class="partner">
+                    <a href="index.html"><img src="img/kot.png" alt="KFC"></a>
+                </article>
+                <article class="partner">
+                    <a href="index.html"><img src="img/favicon.png" alt="Пекарня"></a>
+                </article>
+                <article class="partner">
+                    <a href="index.html"><img src="img/kot.png" alt="burger king"></a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        <img src="img/kot.png" alt="Открой оренбуржье">
+                        <span>Открой Оренбуржье</span>
+                    </a>
+                    <p>Платформа о достопримечательностях Оренбуржской области</p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="mailto:example@mail.ru">example@mail.ru</a></li>
+                        <li><a href="tel:88005553535">88005553535</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Страницы</h4>
+                    <ul>
+                        <li><a href="index.html">Популярное</a></li>
+                        <li><a href="index-dark.html">Тёмная тема</a></li>
+                        <li><a href="login.html">Вход</a></li>
+                        <li><a href="register.html">Регистрация</a></li>
+                        <li><a href="profile.html">Профиль</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Поиск</a></li>
+                        <li><a href="admin.html">Административаня панель</a></li>
+                        <li><a href="landmark.html">Страница достопремечательности</a></li>
+                        <li><a href="index.html">Главная страница</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <h4>@ 2026 Открой Оренбуржье</h4>
+            </div>
+        </div>
+        </div>
+    </footer>
+</body>
+
+</html>

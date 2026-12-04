@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Оренбуржье</title>
+    <link rel="stylesheet" href="css/sttyle.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"><img src="img/favicon.png" alt="Логотип">Оренбуржье</a>
+            <button class="burger" onclick="document.querySelector('.nav').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Поиск</a></li>
+                    <li><a href="index.html">Популярное</a></li>
+                    <li><a href="login.html">Вход</a></li>
+                    <li><a href="register.html">Регистрация</a></li>
+                    <li><a href="index.html">Профиль</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="section">
+        <div class="container">
+            <form class="form">
+                <h1>Регистрация</h1>
+                <label class="label">
+                    Почта
+                    <input class="email" type="email" placeholder="example@mail.ru" required>
+                </label>
+                <label class="label">
+                    Пароль
+                    <input class="password" type="password" placeholder="******" required minlength="6">
+                </label>
+                <label class="label">
+                    Повторите пароль
+                    <input class="password" type="password" placeholder="******" required minlength="6">
+                </label>
+                <div class="buttons-login">
+                    <button type="button" class="btn btn-login">Зарегестрироваться</button>
+                    <button type="button" class="btn btn-login">Сбросить пароль</button>
+                </div>
+                <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+            </form>
+        </div>
+    </section>
+</body>
+
+</html>
